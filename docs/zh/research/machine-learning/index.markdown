@@ -20,6 +20,6 @@ permalink: /zh/research/machine-learning/
   <h2>更广泛的研究兴趣</h2>
   <p>该校正只在 DFTB 收敛后使用，不会改变哈密顿量、能量、力或结构预测，主要面向静电分析和 embedding。它对测试中的中性有机分子表现可靠；对显式带电体系则更困难，因为纯局部模型难以完整表示长程电荷重新分布。</p>
   <h2>相关论文</h2>
-  <p><strong>Ji Huang</strong> and Jiali Chen. “<a href="https://doi.org/10.1080/00268976.2026.2657600" target="_blank">A minimal machine-learning correction of DFTB Mulliken charges towards DFT-level MBIS populations</a>.” <em>Molecular Physics</em>, Article 2657600, 2026.</p>
+  <p><strong>Ji Huang</strong> and Jiali Chen. “<a href="https://doi.org/10.1080/00268976.2026.2657600" target="_blank">A minimal machine-learning correction of DFTB Mulliken charges towards DFT-level MBIS populations</a>.” <em>Molecular Physics</em>, <strong>124</strong> (18), Article 2657600, 2026.</p>
 </div>
 <script src="{{ '/assets/js/animations.js' | relative_url }}" defer></script>

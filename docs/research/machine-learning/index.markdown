@@ -62,8 +62,7 @@ lang: en
     “<a href="https://doi.org/10.1080/00268976.2026.2657600" target="_blank">
     A minimal machine-learning correction of DFTB Mulliken charges towards
     DFT-level MBIS populations</a>.”
-    <em>Molecular Physics</em>,
-    Article 2657600, 2026.
+    <em>Molecular Physics</em>, <strong>124</strong> (18), Article 2657600, 2026.
   </p>
 </div>
 

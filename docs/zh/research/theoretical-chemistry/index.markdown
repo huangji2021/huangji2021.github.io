@@ -26,7 +26,6 @@ permalink: /zh/research/theoretical-chemistry/
   <h2>相关论文</h2>
   <p><strong>Ji Huang</strong>, Tim Kowalczyk, Yoshio Nishimoto, and Daisuke Yokogawa. “<a href="https://doi.org/10.1021/acs.jctc.5c01371" target="_blank">A Restriction-Based Configuration Interaction Approach Based on LC-DFTB: An Efficient Method for Field-Induced Charge Transfer in Molecular Systems</a>.” <em>Journal of Chemical Theory and Computation</em>, <strong>21</strong>, 12592–12600, 2025.</p>
   <p><strong>Ji Huang</strong>, Tim Kowalczyk, and Daisuke Yokogawa. “<a href="https://doi.org/10.1021/acs.jctc.6c00916" target="_blank">Self-Consistent Incorporation of Generalized Born Model into RCI-LC-DFTB for Photoinduced Charge-Separated States</a>.” <em>Journal of Chemical Theory and Computation</em>, <strong>22</strong> (16), 8307–8314, 2026.</p>
-  <h3>预印本</h3>
-  <p><strong>Ji Huang</strong>, Tim Kowalczyk, and Daisuke Yokogawa. “<a href="https://doi.org/10.26434/chemrxiv.15008502/v1" target="_blank">Clustered Graph Partitions Provide Compact Diabatic Bases for RCI-LC-DFTB Charge-Transfer Calculations</a>.” <em>ChemRxiv</em>，第 1 版，2026（预印本）。</p>
+  <p><strong>Ji Huang</strong>, Tim Kowalczyk, and Daisuke Yokogawa. “<a href="https://doi.org/10.1021/acs.jpca.6c06277" target="_blank">Clustered Graph Partitions Provide Compact Diabatic Bases for RCI-LC-DFTB Charge-Transfer Calculations</a>.” <em>The Journal of Physical Chemistry A</em>, <strong>130</strong> (48), 9992–10002, 2026.</p>
 </div>
 <script src="{{ '/assets/js/animations.js' | relative_url }}" defer></script>

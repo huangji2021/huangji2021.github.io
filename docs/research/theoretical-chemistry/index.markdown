@@ -102,14 +102,13 @@ lang: en
     <strong>22</strong> (16), 8307–8314, 2026.
   </p>
 
-  <h3>Preprint</h3>
-
   <p>
     <strong>Ji Huang</strong>, Tim Kowalczyk, and Daisuke Yokogawa.
-    “<a href="https://doi.org/10.26434/chemrxiv.15008502/v1" target="_blank">
+    “<a href="https://doi.org/10.1021/acs.jpca.6c06277" target="_blank">
     Clustered Graph Partitions Provide Compact Diabatic Bases for RCI-LC-DFTB
     Charge-Transfer Calculations</a>.”
-    <em>ChemRxiv</em>, version 1, 2026 (preprint).
+    <em>The Journal of Physical Chemistry A</em>,
+    <strong>130</strong> (48), 9992–10002, 2026.
   </p>
 </div>
 

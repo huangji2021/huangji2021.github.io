@@ -20,6 +20,6 @@ permalink: /ja/research/machine-learning/
   <h2>より広い研究関心</h2>
   <p>補正は DFTB 収束後にのみ適用され、ハミルトニアン、エネルギー、力、構造予測は変更しません。用途は静電解析と embedding です。検証した中性有機分子には良好に機能しますが、純粋に局所的なモデルでは長距離の電荷再分布を十分に表せないため、明示的な荷電分子は今後の課題です。</p>
   <h2>関連論文</h2>
-  <p><strong>Ji Huang</strong> and Jiali Chen. “<a href="https://doi.org/10.1080/00268976.2026.2657600" target="_blank">A minimal machine-learning correction of DFTB Mulliken charges towards DFT-level MBIS populations</a>.” <em>Molecular Physics</em>, Article 2657600, 2026.</p>
+  <p><strong>Ji Huang</strong> and Jiali Chen. “<a href="https://doi.org/10.1080/00268976.2026.2657600" target="_blank">A minimal machine-learning correction of DFTB Mulliken charges towards DFT-level MBIS populations</a>.” <em>Molecular Physics</em>, <strong>124</strong> (18), Article 2657600, 2026.</p>
 </div>
 <script src="{{ '/assets/js/animations.js' | relative_url }}" defer></script>

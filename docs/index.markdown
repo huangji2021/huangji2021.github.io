@@ -99,6 +99,14 @@ lang: en
     <h3>Journal Articles</h3>
 
     <ol>
+      <li>
+        <strong>Ji Huang</strong>, Tim Kowalczyk, and Daisuke Yokogawa.
+        “<a href="https://doi.org/10.1021/acs.jpca.6c06277" target="_blank">
+        Clustered Graph Partitions Provide Compact Diabatic Bases for RCI-LC-DFTB
+        Charge-Transfer Calculations</a>.”
+        <em>The Journal of Physical Chemistry A</em>,
+        <strong>130</strong> (48), 9992–10002, 2026.
+      </li>
 
       <li>
         <strong>Ji Huang</strong>, Tim Kowalczyk, and Daisuke Yokogawa.
@@ -114,8 +122,7 @@ lang: en
         “<a href="https://doi.org/10.1080/00268976.2026.2657600" target="_blank">
         A minimal machine-learning correction of DFTB Mulliken charges towards
         DFT-level MBIS populations</a>.”
-        <em>Molecular Physics</em>,
-        Article 2657600, 2026.
+        <em>Molecular Physics</em>, <strong>124</strong> (18), Article 2657600, 2026.
       </li>
 
       <li>
@@ -134,18 +141,6 @@ lang: en
         Pt-Catalyzed D-Glucose Oxidation Reactions for Glucose Fuel Cells</a>.”
         <em>Journal of The Electrochemical Society</em>,
         <strong>168</strong>, 064511, 2021.
-      </li>
-    </ol>
-
-    <h3>Preprints</h3>
-
-    <ol>
-      <li>
-        <strong>Ji Huang</strong>, Tim Kowalczyk, and Daisuke Yokogawa.
-        “<a href="https://doi.org/10.26434/chemrxiv.15008502/v1" target="_blank">
-        Clustered Graph Partitions Provide Compact Diabatic Bases for RCI-LC-DFTB
-        Charge-Transfer Calculations</a>.”
-        <em>ChemRxiv</em>, version 1, 2026 (preprint).
       </li>
     </ol>
 
