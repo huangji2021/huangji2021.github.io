@@ -218,13 +218,6 @@ lang: en
 
   <div class="publication-list">
 
-    <h3>Languages</h3>
-    <ul>
-      <li>Chinese: Native</li>
-      <li>Japanese: JLPT N1, full score; business-level proficiency</li>
-      <li>English: TOEIC 915</li>
-    </ul>
-
     <h3>Teaching and Professional Experience</h3>
     <ul>
       <li>

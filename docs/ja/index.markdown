@@ -75,7 +75,6 @@ permalink: /ja/
 <section class="section" id="additional">
   <h2>その他</h2>
   <div class="publication-list">
-    <h3>言語</h3><ul><li>中国語：母語</li><li>日本語：JLPT N1 満点、ビジネスレベル</li><li>英語：TOEIC 915</li></ul>
     <h3>教育・職務経験</h3>
     <ul>
       <li>東京大学ティーチング・アシスタント、2023－2025年：《情報》《アルゴリズム入門》《初年次ゼミナール》。</li>

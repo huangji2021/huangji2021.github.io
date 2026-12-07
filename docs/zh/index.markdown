@@ -115,12 +115,6 @@ permalink: /zh/
 <section class="section" id="additional">
   <h2>其他信息</h2>
   <div class="publication-list">
-    <h3>语言能力</h3>
-    <ul>
-      <li>中文：母语</li>
-      <li>日语：JLPT N1 满分，商务水平</li>
-      <li>英语：TOEIC 915</li>
-    </ul>
     <h3>教学与专业经历</h3>
     <ul>
       <li>东京大学助教，2023－2025年：《计算机基础》《算法入门》《初年次研讨课》。</li>
